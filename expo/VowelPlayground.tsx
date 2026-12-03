@@ -4,7 +4,7 @@ import WebView, { type WebViewMessageEvent } from 'react-native-webview';
 import * as Speech from 'expo-speech';
 import { vowelHtml } from './vowelHtml';
 
-export type VowelProgress = { learn: number[]; trace: number[]; rounds: number };
+export type VowelProgress = { learn: number[]; trace: number[]; rounds: number; treasures?: number[] };
 type Props = {
   initialProgress?: VowelProgress;
   onProgress?: (progress: VowelProgress) => void;
@@ -19,7 +19,7 @@ function progress(value: unknown): VowelProgress | undefined {
   const indexes = (xs: unknown): xs is number[] => Array.isArray(xs) &&
     xs.length <= 10 && xs.every(x => Number.isInteger(x) && x >= 0 && x <= 9);
   if (!indexes(v.learn) || !indexes(v.trace) || !Number.isSafeInteger(v.rounds) || v.rounds < 0) return;
-  return { learn: [...new Set(v.learn)], trace: [...new Set(v.trace)], rounds: v.rounds };
+  return { learn: [...new Set(v.learn)], trace: [...new Set(v.trace)], rounds: v.rounds, ...(indexes(v.treasures) ? { treasures: [...new Set(v.treasures)] } : {}) };
 }
 
 export function VowelPlayground({ initialProgress, onProgress }: Props) {
