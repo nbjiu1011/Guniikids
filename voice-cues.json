@@ -1,0 +1,122 @@
+[
+  {
+    "file": "01-i-sound.wav",
+    "glyph": "ㅣ",
+    "text": "이",
+    "kind": "vowel"
+  },
+  {
+    "file": "01-i-word.wav",
+    "glyph": "ㅣ",
+    "text": "이불",
+    "kind": "word"
+  },
+  {
+    "file": "02-a-sound.wav",
+    "glyph": "ㅏ",
+    "text": "아",
+    "kind": "vowel"
+  },
+  {
+    "file": "02-a-word.wav",
+    "glyph": "ㅏ",
+    "text": "아기",
+    "kind": "word"
+  },
+  {
+    "file": "03-ya-sound.wav",
+    "glyph": "ㅑ",
+    "text": "야",
+    "kind": "vowel"
+  },
+  {
+    "file": "03-ya-word.wav",
+    "glyph": "ㅑ",
+    "text": "야구",
+    "kind": "word"
+  },
+  {
+    "file": "04-eo-sound.wav",
+    "glyph": "ㅓ",
+    "text": "어",
+    "kind": "vowel"
+  },
+  {
+    "file": "04-eo-word.wav",
+    "glyph": "ㅓ",
+    "text": "어깨",
+    "kind": "word"
+  },
+  {
+    "file": "05-yeo-sound.wav",
+    "glyph": "ㅕ",
+    "text": "여",
+    "kind": "vowel"
+  },
+  {
+    "file": "05-yeo-word.wav",
+    "glyph": "ㅕ",
+    "text": "여름",
+    "kind": "word"
+  },
+  {
+    "file": "06-eu-sound.wav",
+    "glyph": "ㅡ",
+    "text": "으",
+    "kind": "vowel"
+  },
+  {
+    "file": "06-eu-word.wav",
+    "glyph": "ㅡ",
+    "text": "으스스",
+    "kind": "word"
+  },
+  {
+    "file": "07-o-sound.wav",
+    "glyph": "ㅗ",
+    "text": "오",
+    "kind": "vowel"
+  },
+  {
+    "file": "07-o-word.wav",
+    "glyph": "ㅗ",
+    "text": "오리",
+    "kind": "word"
+  },
+  {
+    "file": "08-yo-sound.wav",
+    "glyph": "ㅛ",
+    "text": "요",
+    "kind": "vowel"
+  },
+  {
+    "file": "08-yo-word.wav",
+    "glyph": "ㅛ",
+    "text": "요리",
+    "kind": "word"
+  },
+  {
+    "file": "09-u-sound.wav",
+    "glyph": "ㅜ",
+    "text": "우",
+    "kind": "vowel"
+  },
+  {
+    "file": "09-u-word.wav",
+    "glyph": "ㅜ",
+    "text": "우유",
+    "kind": "word"
+  },
+  {
+    "file": "10-yu-sound.wav",
+    "glyph": "ㅠ",
+    "text": "유",
+    "kind": "vowel"
+  },
+  {
+    "file": "10-yu-word.wav",
+    "glyph": "ㅠ",
+    "text": "유리",
+    "kind": "word"
+  }
+]
