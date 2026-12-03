@@ -1,9 +1,51 @@
 <!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="theme-color" content="#ebf6ed"><title>구니의 모음 놀이터</title><style>
 :root{font-family:system-ui,-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;color:#163928;background:#ebf6ed;--ink:#163928;--green:#164d35;--paper:#fffdf3;--lime:#e4ef8d;--line:#d0e2d5}*{box-sizing:border-box}body{margin:0;min-width:280px}button{font:inherit;font-weight:800;color:inherit;cursor:pointer;border:0;border-radius:17px;min-height:48px;padding:.65rem 1rem;background:#eaf4e9}button:focus-visible,svg:focus-visible{outline:3px solid #8154be;outline-offset:3px}button:disabled{cursor:default;opacity:.65}main{width:min(100% - 28px,740px);margin:auto;padding:16px 0 max(16px,env(safe-area-inset-bottom))}.top{display:flex;align-items:center;justify-content:space-between;gap:.5rem;margin-bottom:14px}.brand{font-weight:900;display:flex;align-items:center;gap:8px}.brand b{display:grid;place-items:center;width:35px;height:35px;border-radius:50%;background:var(--green);color:#fff}.top small{font-weight:800;padding:7px 12px;background:#fff;border-radius:99px}.hero{isolation:isolate;position:relative;overflow:hidden;background:var(--green);border-radius:26px;color:#fff;padding:22px 140px 22px 20px;min-height:145px}.hero h1{font-size:clamp(1.6rem,6vw,2.75rem);letter-spacing:-.075em;line-height:1.13;margin:.25rem 0}.hero p{margin:.45rem 0 0;color:#ebf5d7;font-size:.96rem}.hero span{color:var(--lime);font-weight:800;font-size:.82rem;letter-spacing:.06em}.mascot{position:absolute;right:3%;bottom:-7px;width:clamp(105px,28vw,185px);z-index:-1}.modes{display:grid;grid-template-columns:repeat(3,1fr);gap:7px;margin:12px 0}.modes button{background:#fff;white-space:nowrap;padding:.45rem .1rem;border:1px solid var(--line);font-size:.95rem}.modes [aria-pressed=true]{background:var(--green);color:#fff;border-color:var(--green)}.card{background:#fff;border:1px solid var(--line);border-radius:25px;padding:16px;box-shadow:0 7px 0 #dcece0}.head{display:flex;align-items:baseline;justify-content:space-between;gap:6px}.head h2{margin:0;font-size:1.31rem;letter-spacing:-.05em}.counter{font-size:.87rem;font-weight:900;color:#496355;white-space:nowrap}.help{margin:.4rem 0 .75rem;color:#3c5c4a;line-height:1.35}.strip{display:grid;grid-template-columns:repeat(10,1fr);gap:5px;margin-bottom:12px}.strip button{padding:0;font-size:1.25rem;border-radius:11px;min-height:43px}.strip [aria-current=true]{background:#dbe982;box-shadow:0 0 0 2px var(--green)}.stage{background:var(--paper);border:1px solid #eee6bf;border-radius:20px;text-align:center;padding:7px 10px 11px}.glyph{font-size:clamp(5rem,22vw,8rem);font-weight:800;line-height:1.01;display:block}.word{font-size:1.32rem;font-weight:850;margin:.2rem}.word strong{color:#6f429f}.primary{background:var(--green);color:white}.sound{background:var(--lime);min-width:130px}.actions{display:flex;flex-wrap:wrap;justify-content:center;gap:7px;margin-top:8px}.actions button{flex:1 1 auto}.status{min-height:1.35rem;margin:.68rem 0 0;font-weight:750;color:#4b3c71}.options{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:10px}.options button{font-size:2.4rem;min-height:72px;padding:0;background:#f3eefc}.options button[data-mark=right]{background:#dbe982;color:#273a11;opacity:1}.options button[data-mark=retry]{background:#ffe6dd}.quiz-stage{padding:14px}.quiz-icon{font-size:3.3rem;line-height:1.2;margin-bottom:6px}.track{height:9px;background:#eaf1ea;border-radius:20px;overflow:hidden;margin:.65rem 0}.track span{display:block;height:100%;background:#76ad66;transition:width .2s}.trace{display:block;width:min(100%,250px);height:auto;aspect-ratio:1;margin:auto;touch-action:none;user-select:none;-webkit-user-select:none;cursor:crosshair;background:radial-gradient(#d7e5d8 1px,transparent 1px) 0 0/15px 15px;border:1px solid #d7e4d8;border-radius:17px}.trace-note{font-size:.89rem;font-weight:750;margin:.35rem 0 0}.finish{text-align:center;padding:16px 0}.finish .badge{font-size:4rem}.finish h3{font-size:1.55rem;margin:.2rem 0}.footer{text-align:center;font-size:.82rem;color:#406351;margin:13px 0 0}.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}[hidden]{display:none!important}@media(max-width:530px){.strip{grid-template-columns:repeat(5,1fr)}.hero{padding-right:112px}.card{padding:13px}}@media(max-width:350px){.hero{padding-right:85px}.mascot{width:100px}.hero p{font-size:.82rem}}@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+/* 구니의 섬: compact, tap-first adventure board */
+:root{--sea:#e9f9f8;--night:#163f46;--mint:#bbf1d1;--sun:#ffdc81}
+body{background:radial-gradient(ellipse at center top,#fff5cd 0,transparent 390px),var(--sea);color:var(--night)}
+.hero{background:linear-gradient(120deg,#125d69,#137f76);min-height:0}
+.hero h1{color:#fff7de}.hero p{color:#eefdf4}.hero>span{background:#fff3b8;color:#204a46}
+.modes{grid-template-columns:repeat(4,minmax(0,1fr))}.modes button{min-width:0;padding:8px 3px;font-size:clamp(.83rem,3.5vw,1rem)}
+.modes button[data-mode=adventure][aria-pressed=true]{background:#176861;color:white;border-color:#176861}
+.card.adventure{background:#fffef9;border:2px solid #dce9da;border-radius:28px}
+.adventure .head{gap:6px}.adventure .counter{background:#fff0be;color:#5a4217}
+.adventure .help{margin-bottom:12px}
+.atlas{position:relative;overflow:hidden;border-radius:21px;padding:12px;background:linear-gradient(165deg,#c8f5e7,#e3f9ff);border:1px solid #bce9df;isolation:isolate}
+.atlas::before{content:"";position:absolute;z-index:-1;width:86%;height:130px;left:8%;top:64px;border:4px dashed #7ccdc4;border-left:0;border-radius:45%;transform:rotate(-11deg)}
+.islands{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;text-align:center}
+.islands li:last-child{grid-column:1/-1;width:53%;margin:auto}
+.islands button{width:100%;padding:8px 4px;border:1px solid #a8d9c9;background:#fffff6;border-radius:18px;box-shadow:0 3px 0 #98d9c9;display:grid;gap:1px;justify-items:center}
+.islands button.is-current{background:#fff2bb;border:2px solid #b66e26;box-shadow:0 3px 0 #efbb61}
+.islands button[disabled]{opacity:1;background:#f3fbfa;color:#34585c;box-shadow:none;border-style:dashed}
+.island-icon{font-size:1.7rem;line-height:1.15}.island-name{font-weight:900}.islands small{font-size:.88rem}
+.treasures{display:grid;grid-template-columns:repeat(5,1fr);gap:5px;padding:9px 0}
+.treasure{background:#fff6db;border:1px dashed #bd9e58;border-radius:10px;text-align:center;min-height:35px;display:grid;place-items:center;font-size:1.1rem}
+.treasure.found{background:#ffe49a;border-style:solid;border-color:#c38738;color:#4e3020;font-weight:950}
+.adventure .stage{margin:8px 0 10px;background:#f0faf2;border-color:#c9eddd}
+.queststeps{display:grid;grid-template-columns:repeat(3,1fr);gap:5px;list-style:none;padding:0;margin:8px 0;font-size:.87rem;font-weight:850;text-align:center}
+.queststeps li{border-radius:30px;background:#eff6f2;padding:7px 3px;color:#345850}
+.queststeps li[aria-current]{background:#185e54;color:white}
+.queststeps li.past{background:#d7f4de}
+.adventure .glyph{font-size:clamp(3.8rem,19vw,6.3rem);line-height:1.08}
+.adventure .actions{flex-wrap:wrap}
+.adventure .primary{background:#146354;color:white;box-shadow:0 4px 0 #0b443e}
+.adventure .primary:active{transform:translateY(2px);box-shadow:0 1px 0 #0b443e}
+.adventure .options button{border-color:#aad8c3;color:#184c43;background:#f5fff9}
+.adventure .options button.missed{background:#fff6df;border-style:dashed}
+.adventure .options button.found{background:#bdf3cc;border-color:#237347}
+.adventure .status{min-height:1.6em}
+.adventure .trace{width:min(100%,230px);display:block;margin-inline:auto;height:auto;aspect-ratio:1}
+.adventure .trace-note{margin:8px 0 0}
+.reward{text-align:center;background:radial-gradient(ellipse at top,#fff0ad,transparent 65%),#f0faf2;border-radius:21px;padding:14px}
+.gem{display:grid;place-items:center;margin:7px auto 13px;width:93px;height:93px;border-radius:30% 49% 28% 49%;transform:rotate(10deg);background:#ffda75;border:3px solid #bc7429;box-shadow:0 6px 0 #bc7429;color:#5b360f;font-size:3.6rem;font-weight:950;animation:gem .38s ease-out both}
+.gem span{transform:rotate(-10deg)}.reward h3{margin:.4em 0}.reward p{margin:.3em 0 1em}
+@keyframes gem{from{transform:scale(.68) rotate(-10deg);opacity:.5}to{transform:scale(1) rotate(10deg);opacity:1}}
+@media(prefers-reduced-motion:reduce){.gem{animation:none}.adventure .primary:active{transform:none}}
+@media(max-width:360px){.hero p{max-width:70%}.modes{gap:3px}.islands{gap:7px}}
 </style><script>window.GUNII_VOWEL_AUDIO = {"이": "./voice-ko-v1/01-i-sound.mp3", "이불": "./voice-ko-v1/01-i-word.mp3", "아": "./voice-ko-v1/02-a-sound.mp3", "아기": "./voice-ko-v1/02-a-word.mp3", "야": "./voice-ko-v1/03-ya-sound.mp3", "야구": "./voice-ko-v1/03-ya-word.mp3", "어": "./voice-ko-v1/04-eo-sound.mp3", "어깨": "./voice-ko-v1/04-eo-word.mp3", "여": "./voice-ko-v1/05-yeo-sound.mp3", "여름": "./voice-ko-v1/05-yeo-word.mp3", "으": "./voice-ko-v1/06-eu-sound.mp3", "으스스": "./voice-ko-v1/06-eu-word.mp3", "오": "./voice-ko-v1/07-o-sound.mp3", "오리": "./voice-ko-v1/07-o-word.mp3", "요": "./voice-ko-v1/08-yo-sound.mp3", "요리": "./voice-ko-v1/08-yo-word.mp3", "우": "./voice-ko-v1/09-u-sound.mp3", "우유": "./voice-ko-v1/09-u-word.mp3", "유": "./voice-ko-v1/10-yu-sound.mp3", "유리": "./voice-ko-v1/10-yu-word.mp3"};</script></head><body><main id="app"><header class="top"><span class="brand"><b aria-hidden="true">ㄱ</b> 구니 한글 숲</span><small>모음 10개</small></header>
-<section class="hero"><span>오늘의 한글 놀이</span><h1>모음 놀이터</h1><p>듣고, 찾고, 손가락으로 써 봐요!</p>
+<section class="hero"><span>구니와 한글 모험</span><h1>모음 놀이터</h1><p>다섯 섬으로 떠나 모음 보물을 찾아요!</p>
 <svg class="mascot" viewBox="0 0 180 145" aria-hidden="true"><path d="M0 145Q54 72 179 120v25" fill="#397553"/><path d="M79 52Q35 44 36 13q37 0 52 33M87 49Q91 7 139 2q-4 34-43 52" fill="#dced80"/><path d="M26 111q-16-58 62-70 63 0 68 52 6 47-68 51-55-1-62-33" fill="#f5d383"/><ellipse cx="66" cy="87" rx="5" ry="7" fill="#173d2b"/><ellipse cx="110" cy="87" rx="5" ry="7" fill="#173d2b"/><path d="M80 100q8 11 16 0" fill="none" stroke="#173d2b" stroke-width="4" stroke-linecap="round"/><ellipse cx="53" cy="99" rx="9" ry="5" fill="#eea480"/><ellipse cx="123" cy="99" rx="9" ry="5" fill="#eea480"/><path d="M152 25h18m-9-9v18M14 60h14m-7-7v14" stroke="#e4ef8d" stroke-width="3" stroke-linecap="round"/></svg></section>
-<nav class="modes" aria-label="놀이 고르기"><button data-mode="learn" aria-pressed="true">① 소리 만나기</button><button data-mode="quiz" aria-pressed="false">② 소리 찾기</button><button data-mode="trace" aria-pressed="false">③ 따라 쓰기</button></nav>
+<nav class="modes" aria-label="놀이 고르기"><button data-mode="adventure" aria-pressed="true">보물섬</button><button data-mode="learn" aria-pressed="false">듣기</button><button data-mode="quiz" aria-pressed="false">찾기</button><button data-mode="trace" aria-pressed="false">쓰기</button></nav>
 <section class="card" id="panel" aria-labelledby="title"><h2 id="title">모음 놀이를 준비하고 있어요</h2><p class="help">이 화면이 계속 보이면 파일 미리보기를 닫고 Safari에서 모음 놀이터 주소를 열어 주세요.</p></section><p class="footer" id="stars"></p><div class="sr" role="status" id="live"></div></main><script>(function(){
 "use strict";
 const D=[
@@ -19,11 +61,12 @@ const D=[
 ['ㅠ','유','유리','🪟',[[31,101,209,101],[91,101,91,175],[150,101,150,175]]]
 ];
 const $=s=>document.querySelector(s), p=$('#panel'), live=$('#live'), key='gunii-vowels-v1';
-let mode='learn', n=0, quiz=[], qi=0, answered=false, wrong=false, score=0, review=new Set(), options=[], hint=false, heard=false, step=0, active=null;
+let mode='adventure', n=0, quiz=[], qi=0, answered=false, wrong=false, score=0, review=new Set(), options=[], hint=false, heard=false, step=0, active=null;
 let saved={learn:[],trace:[],rounds:0};
 function valid(v){return v&&Array.isArray(v.learn)&&Array.isArray(v.trace)&&Number.isInteger(v.rounds)}
 try{const v=JSON.parse(localStorage.getItem(key));if(valid(v))saved=v}catch{}
-if(valid(window.GUNII_INITIAL_PROGRESS))saved=window.GUNII_INITIAL_PROGRESS;
+if(valid(window.GUNII_INITIAL_PROGRESS))saved={...saved,...window.GUNII_INITIAL_PROGRESS};
+for(const k of ['learn','trace','treasures'])saved[k]=[...new Set((Array.isArray(saved[k])?saved[k]:[]).filter(i=>Number.isInteger(i)&&i>=0&&i<10))];
 function save(){try{localStorage.setItem(key,JSON.stringify(saved))}catch{} stars();if(window.ReactNativeWebView?.postMessage)window.ReactNativeWebView.postMessage(JSON.stringify({type:'GUNII_VOWEL_PROGRESS',...saved}))}
 function stars(){$('#stars').textContent='⭐ 만나 본 모음 '+saved.learn.length+'/10 · 써 본 모음 '+saved.trace.length+'/10 · 완료한 게임 '+saved.rounds+'회'}
 function say(s){live.textContent=s;const x=$('#feedback');if(x)x.textContent=s}
@@ -86,7 +129,7 @@ function traceOK(points,line){
  const proj=v=>(v[0]-x)*ux+(v[1]-y)*uy;
  return proj(points.at(-1))-proj(points[0])>=length*.68&&points.every(v=>Math.abs((v[0]-x)*uy-(v[1]-y)*ux)<=24&&proj(v)>=-tol&&proj(v)<=length+tol);
 }
-function bindTrace(){
+function bindTrace(onComplete,onReset){
  const el=$('#tracing'), coord=e=>{const r=el.getBoundingClientRect();return [(e.clientX-r.left-1)*240/(r.width-2),(e.clientY-r.top-1)*240/(r.height-2)]};
  el.onpointerdown=e=>{if(active||step>=D[n][4].length||e.button!==0)return;e.preventDefault();el.setPointerCapture(e.pointerId);active={id:e.pointerId,points:[coord(e)]};redraw()};
  el.onpointermove=e=>{if(active?.id!==e.pointerId)return;active.points.push(coord(e));redraw()};
@@ -95,14 +138,94 @@ function bindTrace(){
   active.points.push(coord(e));const points=active.points;active=null;
   if(!traceOK(points,D[n][4][step])){redraw();say('숫자 점에서 시작해 화살표까지 천천히 이어 봐요.');return}
   step++;redraw();
-  if(step===D[n][4].length){if(!saved.trace.includes(n)){saved.trace.push(n);save()}say('완성! '+D[n][0]+'를 다 썼어요.')}
+  if(step===D[n][4].length){if(onComplete){onComplete();return}if(!saved.trace.includes(n)){saved.trace.push(n);save()}say('완성! '+D[n][0]+'를 다 썼어요.')}
   else say('좋아요! 다음 숫자 점을 찾아요.');
  };
  el.onpointercancel=()=>{active=null;redraw()};
- use('again',()=>{step=0;active=null;redraw();say('첫 번째 숫자 점부터 시작해요.')});
+ use('again',()=>{step=0;active=null;redraw();onReset?.();say('첫 번째 숫자 점부터 시작해요.')});
 }
+const islands=[
+ ['이불 숲','🌿','구니가 잠든 숲에서 반짝이는 모음을 찾아요.'],
+ ['야구 언덕','⚾','공이 데굴데굴 굴러간 곳에 모음이 숨어 있어요.'],
+ ['여름 캠프','⛺','모음 길을 그어서 모닥불을 밝혀요.'],
+ ['오리 호수','🦆','오리들이 잃어버린 모음을 찾아 줘요.'],
+ ['우유 마을','🥛','마을 친구들에게 마지막 모음 보물을 가져다줘요.']
+];
+let mapView='map', quest=0, mission='hear', questHeard=false, questSolved=false, questChoices=[], replay=false;
+function treasures(){return saved.treasures ||= []}
+function jewel(){return treasures().length}
+function unlockAt(){const i=D.findIndex((_,i)=>!treasures().includes(i));return i===-1?5:Math.floor(i/2)}
+function room(view){stopSound();active=null;mapView=view;render();$('#title').focus()}
+function openIsland(i){
+ const j=[i*2,i*2+1].find(x=>!treasures().includes(x));
+ quest=j??i*2; replay=j===undefined; startQuest();
+}
+function startQuest(){n=quest;step=0;mission='hear';questHeard=false;questSolved=false;questChoices=shuffle([quest,...pair[quest]]);room('mission')}
+function questStage(m){mission=m;room('mission')}
+function earn(){
+ if(!treasures().includes(quest)){treasures().push(quest);treasures().sort((a,b)=>a-b);save()}
+ room('reward');
+}
+function renderAdventure(){
+ if(mapView==='map'){
+  const unlocked=unlockAt();
+  p.innerHTML=head('보물섬 지도','💎 '+jewel()+' / 10',jewel()===10?'섬의 보물을 모두 모았어요! 좋아하는 섬에 다시 가 볼까요?':'구니와 섬을 하나씩 탐험하며 모음 보물을 모아요.')+
+   '<div class="atlas"><ol class="islands">'+islands.map(([name,icon],i)=>{
+    const completed=treasures().includes(i*2)&&treasures().includes(i*2+1);
+    return '<li><button type="button" data-island="'+i+'" '+(i>unlocked?'disabled':'')+' class="'+(i===unlocked?'is-current':'')+'"><span class="island-icon" aria-hidden="true">'+icon+'</span><span class="island-name">'+name+'</span><small>'+D[i*2][0]+' · '+D[i*2+1][0]+(completed?' · 완료':i>unlocked?' · 잠김':' · 출발')+'</small></button></li>';
+   }).join('')+'</ol></div><div class="treasures" aria-label="모음 보물함">'+D.map(([t],i)=>treasures().includes(i)?'<span class="treasure found" aria-label="'+t+' 보물 획득">'+t+'</span>':'<span class="treasure" aria-label="'+t+' 보물 빈칸">◇</span>').join('')+'</div>';
+  p.querySelectorAll('[data-island]').forEach(b=>b.onclick=()=>openIsland(+b.dataset.island));return;
+ }
+ const v=D[quest], [place,icon,story]=islands[Math.floor(quest/2)];
+ if(mapView==='reward'){
+  const atEnd=quest%2===1, all=jewel()===10;
+  p.innerHTML=head(atEnd?(all?'보물함이 가득 찼어요!':place+' 탐험 성공!'):'모음 보물을 찾았어요!','💎 '+jewel()+' / 10','')+
+   '<div class="reward"><div class="gem" aria-hidden="true"><span>'+v[0]+'</span></div><h3>'+v[0]+' 보물 '+(replay?'다시 발견!':'획득!')+'</h3><p>'+(atEnd?(all?'모든 보물을 모았어요. 오늘 모험은 여기까지!':'오늘은 여기서 쉬어도 좋아요. 지도에서 다음 섬이 기다려요.'):'같은 섬에 모음 보물이 하나 더 숨어 있어요.')+'</p></div>'+
+   '<div class="actions">'+buttons('지도 보기','map-back',atEnd?'primary':'')+(atEnd?'':buttons('다음 보물 찾기','next-quest','primary'))+'</div>';
+  use('map-back',()=>room('map'));use('next-quest',()=>{quest++;startQuest()});return;
+ }
+ const index=['hear','find','trace'].indexOf(mission);
+ const titles=['소리를 만나 봐요','어떤 모음이 들려요?','반짝이는 길을 그어요'];
+ p.innerHTML=head(titles[index],icon+' '+place,index===0?story:index===1?'소리를 듣고 닮은 모양을 골라요.':'숫자 점에서 시작해 화살표까지 손가락으로 이어 봐요.')+
+  '<ol class="queststeps" aria-label="미션 순서">'+['듣기','찾기','따라 쓰기'].map((label,i)=>'<li '+(i===index?'aria-current="step"':i<index?'class="past"':'')+'>'+(i<index?'✓ ':i+1+' ')+label+'</li>').join('')+'</ol>'+
+  (index===0?'<div class="stage"><span class="glyph">'+v[0]+'</span><p class="word"><span aria-hidden="true">'+v[3]+'</span> <strong>'+v[1]+'</strong>'+v[2].slice(1)+'</p>'+buttons('🔊 '+v[1]+' 소리 듣기','listen','sound')+'</div><div class="actions">'+buttons('낱말 듣기','word')+buttons('소리 찾기','quest-next','primary')+'</div>':
+   index===1?'<div class="stage quiz-stage"><div class="quiz-icon" aria-hidden="true">🎧</div>'+buttons('🔊 소리 듣기','listen','sound')+'</div><div class="options">'+questChoices.map(i=>'<button type="button" data-guess="'+i+'" disabled>'+D[i][0]+'</button>').join('')+'</div><div class="actions">'+buttons('힌트 보기','quest-hint')+buttons('따라 쓰기','quest-next','primary')+'</div>':
+   '<div class="stage"><svg id="tracing" class="trace" viewBox="0 0 240 240" role="img" aria-label="'+v[0]+' 따라 쓰기 그림판"></svg><p id="trace-note" class="trace-note"></p></div><div class="actions">'+buttons('다시 쓰기','again')+buttons('보물 받기','quest-next','primary')+'</div><div class="actions">'+buttons('손가락이 어려우면 획 따라 보기','guide-stroke')+'</div>')+
+   status()+'<div class="actions">'+buttons('지도 보기','map-back')+'</div>';
+ use('map-back',()=>room('map'));
+ const next=$('#quest-next');next.hidden=true;
+ if(index===0){
+  const heard=()=>{if(!saved.learn.includes(quest)){saved.learn.push(quest);save()}next.hidden=false};
+  use('listen',()=>{heard();say('입으로 ‘'+v[1]+'’ 하고 따라 해 봐요.');speak(v[1],()=>say('소리가 나지 않으면 화면의 ‘'+v[1]+'’를 함께 읽어 봐요.'))});
+  use('word',()=>{heard();speak(v[2],()=>say('낱말 ‘'+v[2]+'’를 함께 읽어 봐요.'))});
+  use('quest-next',()=>questStage('find'));
+ }else if(index===1){
+  const unlock=()=>{questHeard=true;p.querySelectorAll('[data-guess]:not(.missed)').forEach(b=>b.disabled=false)};
+  const hint=()=>{if(!questSolved){unlock();say('힌트! ‘'+v[1]+'’ 소리는 '+v[0]+' 모양이에요.')}};
+  use('listen',()=>{if(!questSolved){unlock();say('어떤 모음인지 골라 봐요.')}speak(v[1],hint)});
+  use('quest-hint',hint);
+  p.querySelectorAll('[data-guess]').forEach(b=>b.onclick=()=>{
+   if(!questHeard||questSolved)return;
+   if(+b.dataset.guess!==quest){b.classList.add('missed');b.disabled=true;say('아깝다! 소리를 한 번 더 듣거나 힌트를 봐요.');$('#listen').focus();return}
+   questSolved=true;b.classList.add('found');p.querySelectorAll('[data-guess]').forEach(k=>k.disabled=true);
+   $('#quest-hint').disabled=true;next.hidden=false;say('찾았다! '+v[0]+' 모음이에요.');next.focus();
+  });
+  use('quest-next',()=>questStage('trace'));
+ }else{
+  let guided=false;
+  redraw();bindTrace(()=>{
+   if(!guided&&!saved.trace.includes(quest)){saved.trace.push(quest);save()}
+   next.hidden=false;$('#guide-stroke').hidden=true;say('길이 반짝! 모음 보물을 열어 봐요.');
+  },()=>{guided=false;next.hidden=true;$('#guide-stroke').hidden=false});
+  use('guide-stroke',()=>{if(step>=v[4].length)return;guided=true;active=null;step++;redraw();if(step===v[4].length){next.hidden=false;$('#guide-stroke').hidden=true;say('모음 길을 끝까지 살펴봤어요.');next.focus()}else say('다음 획도 볼까요?')});
+  use('quest-next',()=>{if(step===v[4].length)earn()});
+ }
+}
+
 function render(){
  document.querySelectorAll('[data-mode]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.mode===mode));
+ p.classList.toggle('adventure',mode==='adventure');
+ if(mode==='adventure'){renderAdventure();stars();return}
  const v=D[n];
  if(mode==='learn'){
  p.innerHTML=head('모음과 친구 되기',(n+1)+' / 10','모음을 고르고 소리를 따라 말해 봐요.')+strip()+
@@ -137,7 +260,7 @@ function render(){
  }
  p.querySelectorAll('[data-letter]').forEach(b=>b.onclick=()=>select(+b.dataset.letter,true));stars();
 }
-function switchTo(m){if(mode===m)return;stopSound();mode=m;if(m==='quiz')round(D.map((_,i)=>i));else render();$('#title').focus()}
+function switchTo(m){if(mode===m){if(m==='adventure'&&mapView!=='map')room('map');return}stopSound();active=null;step=0;mode=m;if(m==='adventure')mapView='map';if(m==='quiz')round(D.map((_,i)=>i));else render();$('#title').focus()}
 document.querySelectorAll('[data-mode]').forEach(b=>b.onclick=()=>switchTo(b.dataset.mode));
 render();
 })();</script></body></html>
